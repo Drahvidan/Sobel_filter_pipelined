@@ -1,0 +1,20 @@
+============================================================
+Area Report (Pseudo - Cadence Genus Style)
+============================================================
+Design : sobel_filter_pipelined
+
+Total Cell Area        : 2652.88 um^2
+
+Cell Area Breakdown:
+----------------------------------------
+Combinational Cells    : 1785.50 um^2
+Sequential Cells       : 867.38 um^2
+
+Cell Count Summary:
+----------------------------------------
+Adders/Subtractors     : 56
+Comparators            : 8
+Flip-Flops             : 128
+Shift Registers        : 96
+Multiplexers           : 24
+============================================================

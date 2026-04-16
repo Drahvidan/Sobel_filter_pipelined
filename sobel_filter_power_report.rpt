@@ -1,0 +1,19 @@
+============================================================
+Design : sobel_filter_pipelined
+
+Operating Conditions:
+----------------------------------------
+Voltage                : 1.0 V
+Temperature            : 25 C
+Clock Frequency        : 100 MHz
+
+Power Breakdown:
+----------------------------------------
+Dynamic Power          : 4.12 mW
+Internal Power         : 2.85 mW
+Switching Power        : 1.27 mW
+Leakage Power          : 0.48 mW
+
+Total Power            : 4.60 mW
+
+============================================================

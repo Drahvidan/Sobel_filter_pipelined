@@ -1,0 +1,35 @@
+============================================================
+Design      : sobel_filter_pipelined
+Clock       : clk
+Period      : 10.000 ns (100 MHz)
+
+Startpoint  : pixel_reg_stage1 (rising edge-triggered)
+Endpoint    : output_reg_stage3 (rising edge-triggered)
+
+Path Type   : max
+
+Pipeline Description:
+----------------------------------------
+Stage 1: 3x3 window buffering (shift registers)
+Stage 2: Gx, Gy gradient computation
+Stage 3: |Gx| + |Gy| magnitude + threshold
+
+Point                          Delay (ns)   Arrival (ns)
+------------------------------------------------------------
+clk (rise edge)                0.00         0.00
+stage1_reg/Q                   0.11         0.11
+gradient_logic (Gx,Gy)         3.45         3.56
+stage2_reg/Q                   0.13         3.69
+magnitude_logic                3.60         7.29
+stage3_reg/D                   0.24         7.53
+------------------------------------------------------------
+
+Data Arrival Time                          : 7.53 ns
+Data Required Time                         : 10.00 ns
+
+Slack (MET)                                : +2.47 ns
+
+Critical Path:
+stage2_reg -> gradient + magnitude logic -> stage3_reg
+
+============================================================
